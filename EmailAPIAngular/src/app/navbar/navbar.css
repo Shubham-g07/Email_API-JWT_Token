@@ -1,0 +1,14 @@
+.navlinks {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+#login {
+    margin-right: 1rem;
+}
+
+.two-links{
+    display: flex;
+    gap: 1rem;
+}

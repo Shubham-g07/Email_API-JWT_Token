@@ -1,0 +1,39 @@
+.field{
+    width: 100%;
+}
+
+.card{
+    padding: 2rem;
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    background-color: white;
+}
+
+.container{
+    padding-top: 1rem;
+}
+
+.sendBtn{
+    margin-right: 1rem;
+}
+
+.progressbardiv{
+    width: calc(100% + 4rem);
+    display: flex;
+    justify-content: center;
+    margin: 0%;
+    padding: 0%;
+    margin-left: -2rem;
+    margin-right: -2rem;
+    
+}
+
+.progressbar{
+    width: 100%; 
+}
+
+.disabled-bg{
+    background-color: #e0e0e0;
+    opacity: 0.7;
+}

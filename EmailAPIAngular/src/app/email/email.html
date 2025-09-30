@@ -1,0 +1,58 @@
+<div class="container">
+  <div class="card">
+
+    <div class="progressbardiv">
+      <mat-progress-bar
+        *ngIf="!flag"
+        class="progressbar"
+        mode="indeterminate"
+      ></mat-progress-bar>
+    </div>
+
+
+    <h1>Compose Your Email Here!!!</h1>
+    <br />
+
+    <form (ngSubmit)="doSubmit()">
+      <mat-form-field class="field" appearance="outline">
+        <mat-label>To</mat-label>
+        <input
+          name="to"
+          [(ngModel)]="data.to"
+          matInput
+          placeholder="Enter Email"
+        />
+      </mat-form-field>
+
+      <mat-form-field class="field" appearance="outline">
+        <mat-label>Subject</mat-label>
+        <input
+          name="subject"
+          [(ngModel)]="data.subject"
+          matInput
+          placeholder="Enter Subject"
+        />
+      </mat-form-field>
+
+      <mat-form-field class="field" appearance="outline">
+        <mat-label>Email Content</mat-label>
+        <textarea
+          name="msg"
+          [(ngModel)]="data.msg"
+          rows="13"
+          matInput
+          placeholder="Enter Email content here "
+        ></textarea>
+      </mat-form-field>
+
+      <div>
+        <button [disabled]="!flag" class="sendBtn" mat-raised-button color="primary" type="submit">
+          Send
+        </button>
+        <button class="resetBtn" mat-raised-button color="accent" type="reset">
+          Reset
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
